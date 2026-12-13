@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#25bfdf">
+<title>الوكيل | AL WAKEEL</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span>AL</span> WAKEEL<small>الوكيل للتجارة الإلكترونية</small></a>
+  <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+  <nav id="nav">
+    <a href="#">الرئيسية</a><a href="#categories">الأقسام</a>
+    <a href="#products">المنتجات</a><a href="#seller">للبائعين</a>
+  </nav>
+  <button class="cart-btn" id="cartBtn">🛒 السلة <b id="cartCount">0</b></button>
+</header>
+
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">سوق إلكتروني يجمعك بالعالم</span>
+    <h1>كل ما تبحث عنه،<br><em>في مكان واحد</em></h1>
+    <p>اكتشف المنتجات والمتاجر والخدمات في اليمن والسعودية.</p>
+    <a class="primary-btn" href="#products">ابدأ التسوق</a>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="bubble bubble-one">🛍️</div><div class="bubble bubble-two">📦</div>
+    <div class="bubble bubble-three">💳</div>
+    <div class="hero-circle">WAKEEL</div>
+  </div>
+</section>
+
+<section class="stats">
+  <article><strong>متعدد الأقسام</strong><span>خيارات متنوعة</span></article>
+  <article><strong>اليمن 🇾🇪</strong><span>السوق الأول</span></article>
+  <article><strong>السعودية 🇸🇦</strong><span>سوق إضافي</span></article>
+</section>
+
+<main class="wrap">
+  <section class="search-panel">
+    <div><h2>ابحث عن منتجك</h2><p>اكتب اسم المنتج أو القسم</p></div>
+    <input id="searchInput" type="search" placeholder="مثال: هاتف، ملابس، أثاث...">
+    <button class="primary-btn" id="searchBtn">بحث</button>
+  </section>
+
+  <section id="categories">
+    <div class="section-head"><div><span class="eyebrow">تسوق بسهولة</span><h2>الأقسام الرئيسية</h2></div></div>
+    <div class="category-grid">
+      <button class="category" data-category="إلكترونيات"><span>📱</span>الإلكترونيات</button>
+      <button class="category" data-category="ملابس"><span>👕</span>الملابس والأزياء</button>
+      <button class="category" data-category="منزل"><span>🏠</span>المنزل والأثاث</button>
+      <button class="category" data-category="سيارات"><span>🚗</span>السيارات</button>
+      <button class="category" data-category="غذائيات"><span>🛒</span>الغذائيات</button>
+      <button class="category" data-category="خدمات"><span>💻</span>الخدمات</button>
+      <button class="category" data-category="عقارات"><span>🏢</span>العقارات</button>
+      <button class="category" data-category="أخرى"><span>🎁</span>أقسام أخرى</button>
+    </div>
+  </section>
+
+  <section id="products" class="products-section">
+    <div class="section-head"><div><span class="eyebrow">مختارة لك</span><h2>منتجات المنصة</h2></div><button class="text-btn" id="allProducts">عرض الكل ←</button></div>
+    <div id="productList" class="product-grid"><p class="notice">جارٍ تحميل المنتجات...</p></div>
+  </section>
+
+  <section id="seller" class="seller-banner">
+    <div><span class="eyebrow">هل تمتلك نشاطاً تجارياً؟</span><h2>افتح متجرك على الوكيل</h2><p>قدّم طلب انضمام، وبعد مراجعة البيانات يمكن تفعيل متجرك.</p></div>
+    <button class="pink-btn" id="openSeller">🌸 انضم كبائع</button>
+  </section>
+</main>
+
+<footer><strong>AL WAKEEL</strong><p>الوكيل – سوقك الإلكتروني الشامل</p><p>اليمن 🇾🇪 | السعودية 🇸🇦</p><small>نسخة تجريبية أولية © 2026</small></footer>
+
+<div class="modal" id="sellerModal" aria-hidden="true">
+  <div class="modal-card">
+    <button class="close" id="closeSeller" aria-label="إغلاق">×</button>
+    <span class="eyebrow">خطوة نحو متجرك الإلكتروني</span>
+    <h2>طلب الانضمام كبائع</h2>
+    <p class="muted">أدخل بياناتك الأساسية. سيتم حفظ الطلب في قاعدة بيانات المشروع.</p>
+    <form id="sellerForm">
+      <label>اسم صاحب المتجر<input name="owner_name" required maxlength="100" placeholder="الاسم الكامل"></label>
+      <label>اسم المتجر<input name="store_name" required maxlength="100" placeholder="اسم المتجر"></label>
+      <label>رقم التواصل<input name="phone" required maxlength="20" type="tel" placeholder="رقم الهاتف"></label>
+      <label>الدولة<select name="country" required><option value="">اختر الدولة</option><option>اليمن</option><option>السعودية</option></select></label>
+      <label>نوع النشاط<select name="activity" required><option value="">اختر النشاط</option><option>إلكترونيات</option><option>ملابس</option><option>منزل وأثاث</option><option>سيارات</option><option>غذائيات</option><option>عقارات</option><option>خدمات</option><option>أخرى</option></select></label>
+      <button class="primary-btn submit" type="submit">إرسال طلب الانضمام</button>
+      <p id="sellerMessage" class="form-message" role="status"></p>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="cartModal" aria-hidden="true">
+  <div class="modal-card">
+    <button class="close" id="closeCart" aria-label="إغلاق">×</button>
+    <h2>سلة التسوق</h2><div id="cartItems"></div>
+    <p class="cart-total" id="cartTotal"></p>
+    <p class="muted">السلة تجريبية في هذه النسخة، ولا يتم إنشاء طلب أو تحصيل أي مبلغ.</p>
+  </div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
